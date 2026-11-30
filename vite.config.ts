@@ -64,6 +64,12 @@ function renderI18n(): Plugin {
         const self = urlOf(lang);
         html = html.replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${self}$2`);
         html = html.replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${self}$2`);
+        // manifest 是插件生成的，不在 public/，Vite 不会给绝对路径加 base。
+        // 硬编码 /manifest.webmanifest 会让 Pages 子路径部署在 verify 阶段挂掉。
+        html = html.replace(
+          /(<link rel="manifest" href=")[^"]*(")/,
+          `$1${BASE}manifest.webmanifest$2`,
+        );
 
         const alts = LOCALES.map((l) =>
           `<link rel="alternate" hreflang="${l === 'zh' ? 'zh-Hans' : 'en'}" href="${urlOf(l)}">`
