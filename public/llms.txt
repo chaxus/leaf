@@ -1,0 +1,29 @@
+# Leaf
+
+> Flatten curved photos of documents, books, and booklets entirely in your browser. Fixes perspective, straightens warped lines, removes shadows, and exports clean images or multi-page PDFs — files never leave your device. Open source by chaxus (https://chaxus.com/).
+
+Live app: https://leaf.chaxus.com/ (English) · https://leaf.chaxus.com/zh/ (简体中文)
+Machine-readable manifest: https://leaf.chaxus.com/meta.json
+
+## Capabilities
+
+- **Perspective correction**: automatic document quad detection with interactive corner magnifier adjustment.
+- **Curvature straightening**: estimates page warp from ruled/text lines and flattens bound book or booklet curves.
+- **Shadow & lighting cleanup**: evens out uneven lighting and removes hand/gutter shadows while preserving text clarity.
+- **Multi-page & PDF export**: arrange multiple flattened pages onto sheets and export as images or a multi-page PDF.
+- **100% client-side & offline**: all image processing runs locally in the browser (WebAssembly) with Service Worker offline caching; nothing is uploaded to any server.
+
+## Source
+
+- Repository: https://github.com/chaxus/leaf
+- Sitemap: https://leaf.chaxus.com/sitemap.xml
+
+## FAQ
+
+- **What is Leaf?** A free browser tool that turns curved photos of books or documents into flat, shadow-free scans and PDFs at https://leaf.chaxus.com/.
+- **Are my photos uploaded to a server?** No. All processing runs locally in your browser and works offline after first load.
+- **What formats does Leaf accept?** Standard image formats plus HEIC/HEIF photos, with image and multi-page PDF export.
+
+## Author
+
+chaxus — https://chaxus.com/ — https://github.com/chaxus

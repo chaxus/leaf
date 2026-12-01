@@ -1,0 +1,31 @@
+{
+  "schema": "https://leaf.chaxus.com/meta.json",
+  "name": "Leaf",
+  "tagline": "Flatten curved photos of documents, in your browser",
+  "description": "Turn a photo of a curved book or booklet page into a flat, cropped, shadow-free scan. Fixes perspective, straightens warped lines, removes shadows, and exports multi-page PDFs entirely offline in the browser.",
+  "url": "https://leaf.chaxus.com/",
+  "repository": "https://github.com/chaxus/leaf",
+  "author": {
+    "name": "chaxus",
+    "url": "https://chaxus.com/",
+    "github": "https://github.com/chaxus"
+  },
+  "runtime": {
+    "clientOnly": true,
+    "offlinePwa": true,
+    "uploads": false
+  },
+  "locales": ["en", "zh-Hans"],
+  "features": [
+    "Perspective correction",
+    "Curvature straightening from ruled lines",
+    "Shadow removal",
+    "Multi-page PDF export",
+    "Fully offline — no upload"
+  ],
+  "links": {
+    "llms": "https://leaf.chaxus.com/llms.txt",
+    "sitemap": "https://leaf.chaxus.com/sitemap.xml",
+    "manifest": "https://leaf.chaxus.com/manifest.webmanifest"
+  }
+}

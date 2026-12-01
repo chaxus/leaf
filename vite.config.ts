@@ -110,7 +110,7 @@ ${urls}
       this.emitFile({ type: 'asset', fileName: 'robots.txt',
         source: NOINDEX
           ? 'User-agent: *\nDisallow: /\n'
-          : `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}${BASE}sitemap.xml\n` });
+          : `User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: ${ORIGIN}${BASE}sitemap.xml\n` });
     },
   };
 }

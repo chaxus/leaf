@@ -14,17 +14,86 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
+<link rel="author" href="https://chaxus.com/">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="/meta.json" title="Leaf metadata">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="stylesheet" href="/node_modules/ranui/dist/ranui.css">
 <link rel="stylesheet" href="/src/styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication",
- "name":"Leaf","url":"https://leaf.chaxus.com/",
- "applicationCategory":"MultimediaApplication",
- "operatingSystem":"Any browser",
- "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
- "description":"Flatten curved photos of documents entirely in the browser. Perspective correction, curvature straightening and shadow removal, with no upload.",
- "featureList":["Perspective correction","Curvature straightening from ruled lines","Shadow removal","Multi-page PDF export","Fully offline — no upload"]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://chaxus.com/#person",
+      "name": "chaxus",
+      "url": "https://chaxus.com/",
+      "sameAs": ["https://github.com/chaxus"]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://leaf.chaxus.com/#app",
+      "name": "Leaf",
+      "url": "https://leaf.chaxus.com/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any browser",
+      "inLanguage": ["en", "zh-Hans"],
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Flatten curved photos of documents entirely in the browser. Perspective correction, curvature straightening and shadow removal, with no upload.",
+      "featureList": [
+        "Perspective correction",
+        "Curvature straightening from ruled lines",
+        "Shadow removal",
+        "Multi-page PDF export",
+        "Fully offline — no upload"
+      ],
+      "author": { "@id": "https://chaxus.com/#person" },
+      "publisher": { "@id": "https://chaxus.com/#person" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/chaxus/leaf#source",
+      "name": "leaf",
+      "url": "https://github.com/chaxus/leaf",
+      "codeRepository": "https://github.com/chaxus/leaf",
+      "programmingLanguage": "TypeScript",
+      "targetProduct": { "@id": "https://leaf.chaxus.com/#app" },
+      "author": { "@id": "https://chaxus.com/#person" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://leaf.chaxus.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Leaf?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leaf is a free browser app that flattens curved photos of books and documents into clean, cropped, shadow-free scans and multi-page PDFs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do my document photos leave my device?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Leaf processes every image locally in your browser with zero server uploads and works offline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the Leaf source code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The open-source repository is at https://github.com/chaxus/leaf."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0MPS5WH1C0"></script>
 <script>
