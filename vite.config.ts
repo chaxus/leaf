@@ -193,7 +193,21 @@ p{color:#666;margin:0 0 20px}@media(prefers-color-scheme:dark){p{color:#a1a1a1}}
 ` });
 
       // sw.js 和清单绝不能被长期缓存，否则新版本推不下去
-      this.emitFile({ type: 'asset', fileName: '_headers', source: `/sw.js
+      this.emitFile({ type: 'asset', fileName: '_headers', source: `/
+  Link: </llms.txt>; rel="alternate"; type="text/plain", </meta.json>; rel="alternate"; type="application/json"
+/index.html
+  Link: </llms.txt>; rel="alternate"; type="text/plain", </meta.json>; rel="alternate"; type="application/json"
+/zh/
+  Link: </llms.txt>; rel="alternate"; type="text/plain", </meta.json>; rel="alternate"; type="application/json"
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+/meta.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+/sw.js
   Cache-Control: no-cache
 /precache.json
   Cache-Control: no-cache
